@@ -1,0 +1,33 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "cnsm-dataset"
+dynamic = ["version"]
+authors = [
+  {name = "Hugo Pauget Ballesteros", email = "hugo@paugesteros.com"},
+]
+requires-python = ">=3.9"
+dependencies = [
+    "pandas",
+    "numpy",
+    "librosa",
+    "scipy",
+    "soundfile",
+    "matplotlib",
+    "mocap @ git+https://github.com/hugo-paugesteros/mocap.git",
+    "admittances @ git+https://github.com/hugo-paugesteros/admittances.git",
+    "recordings @ git+https://github.com/hugo-paugesteros/recordings.git"
+]
+description = "Python library for reading and manipulating the CNSM dataset."
+readme = "readme.md"
+
+[tool.hatch.version]
+path = "src/dataset/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/dataset"]
+
+[tool.hatch.metadata]
+allow-direct-references = true

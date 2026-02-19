@@ -1,0 +1,17 @@
+# Data
+data/raw/
+data/processed/
+data/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+.env
+
+# Editor
+.vscode/
+.idea/
+.DS_Store
